@@ -31,6 +31,7 @@ modules:
         - xdg-desktop-portal-kde
         - plasma-breeze
         - breeze-gtk 
+        - gcr
       exclude: 
         - waybar
         - fuzzel
